@@ -206,7 +206,6 @@ pihole4.hoerli.net
 please.dontsteal.my.id
 pope.cnblw.me
 privacydns.go6lab.si
-puredns.org
 resolver-eu.lelux.fi
 resolver.noaddns.com
 sby-doh.limotelu.org
