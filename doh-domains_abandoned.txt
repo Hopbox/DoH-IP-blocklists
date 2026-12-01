@@ -66,6 +66,7 @@ dns.dns-over-https.com
 dns.dnsoverhttps.net
 dns.doh.my.id
 dns.dutchwhite.nl
+dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.ellichua.com
@@ -140,6 +141,7 @@ doh.micronets.in
 doh.nala.ru
 doh.neowutran.ovh
 doh.netweaver.uk
+doh.niyawe.de
 doh.no.ahadns.net
 doh.ny.ahadns.net
 doh.pl.ahadns.net
