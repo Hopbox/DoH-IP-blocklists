@@ -60,14 +60,12 @@ dns.bw.i81.ru
 dns.ceai.com.tw
 dns.cfiec.net
 dns.comeonjames.club
-dns.containerpi.com
 dns.cybershell.xyz
 dns.d96.info
 dns.dns-over-https.com
 dns.dnsoverhttps.net
 dns.doh.my.id
 dns.dutchwhite.nl
-dns.dyn1.de
 dns.east.comss.one
 dns.edgy.network
 dns.ellichua.com

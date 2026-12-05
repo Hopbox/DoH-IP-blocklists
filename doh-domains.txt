@@ -118,6 +118,7 @@ dns.cmrg.net
 dns.colorfreedom.org
 dns.comss.one
 dns.connect.fail
+dns.containerpi.com
 dns.cwlys.com
 dns.d365.in
 dns.d4d.moe
@@ -130,6 +131,7 @@ dns.digitale-gesellschaft.ch
 dns.digitalsize.net
 dns.dnshome.de
 dns.dnswarden.com
+dns.dyn1.de
 dns.eddi.net
 dns.edison42.dev
 dns.elemental.software
