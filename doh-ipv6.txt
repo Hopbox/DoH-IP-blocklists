@@ -39,7 +39,8 @@
 2001:4ba0:cafe:3d2::1                   # ns2.opennameserver.org
 2001:4ca0:200:3:200:5efe:8d54:4502      # esel.stusta.mhn.de
 2001:4ca0:200:3:200:5efe:8d54:451d      # muli.stusta.mhn.de
-2001:558:fd00:ca::a                     # doh.xfinity.com
+2001:550:2:6f::f3:2                     # doh1.b-cdn.net
+2001:558:fd00:ca::5                     # doh.xfinity.com
 2001:620:0:ff::2                        # dns.switch.ch
 2001:620:0:ff::3                        # dns.switch.ch
 2001:638:602:1181:dcad:beff:feef:14     # doh.ibr.cs.tu-bs.de
@@ -60,7 +61,7 @@
 2001:8b0::2022                          # dns.aa.net.uk
 2001:8b0::2023                          # dns.aa.net.uk
 2001:8d8:100f:f000::200                 # project-evoex.de
-2001:9e8:4003:d6c3:6b4:feff:fe9b:eb1d   # area51.mywire.org
+2001:9e8:4003:ec60:6b4:feff:fe9b:eb1d   # area51.mywire.org
 2001:9e8:4039:7761:21a:8cff:fe43:9654   # adguard.bitteeinbyte.de
 2001:b000:168::1                        # dns.hinet.net
 2001:b000:168::2                        # dns.hinet.net
@@ -70,13 +71,12 @@
 2001:bc8:710:1efa:dc00:ff:fe34:a339     # fr-dns1.bancuh.com
 2001:de4::101                           # dns.twnic.tw
 2001:de4::102                           # dns.twnic.tw
+2003:180:2:7000:0:4:0:53                # dns.telekom.de
 2003:180:2:8100:0:4:0:53                # dns.telekom.de
-2003:180:2::4:0:53                      # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2400:3200::1                            # dns.alidns.com
 2400:3200:baba::1                       # dns.alidns.com
-2400:52e0:1a04::1310:1                  # doh1.b-cdn.net
 2400:6180:0:d0::5f73:4001               # doh.tiar.app
 2400:6180:0:d0::f7:1001                 # sg-dns1.bancuh.com
 2400:6180:100:d0::4e0:6001              # do.shimul.me
@@ -112,8 +112,8 @@
 2600:1f28:14:801:89d1:35ca:2a38:a91a    # dns.api.globus.org
 2600:1f28:14:802:3e98:5461:48bf:3b6d    # dns.api.globus.org
 2600:1f28:60:800:2a05:c7e1:665f:9b18    # dns.api.staging.globuscs.info
+2600:1f28:60:800:8536:3aa:f1db:d5f1     # dns.api.sandbox.globuscs.info
 2600:1f28:60:800:865c:2f8:b40a:6cf7     # dns.api.test.globuscs.info
-2600:1f28:60:800:9f50:4a5d:fd55:37d2    # dns.api.sandbox.globuscs.info
 2600:1f28:60:800:c453:2bf3:f20b:9a9d    # dns.api.integration.globuscs.info
 2600:1f28:60:800:cab8:84c1:5ba2:6ae5    # dns.api.preview.globus.org
 2600:1f28:60:801:2b51:b65a:f117:5b46    # dns.api.sandbox.globuscs.info
@@ -168,7 +168,7 @@
 2606:4700:3030::ac43:8ba4               # commons.host
 2606:4700:3030::ac43:a208               # dns.dgea.fr
 2606:4700:3030::ac43:d1ad               # dns.silentlybren.com
-2606:4700:3031::6815:1823               # doh-sg.blahdns.com
+2606:4700:3031::6815:1823               # doh-de.blahdns.com
 2606:4700:3031::6815:1f3a               # dns-secondary.cloudnx.cloud
 2606:4700:3031::6815:2767               # adguard-kartoffel.zernico.de
 2606:4700:3031::6815:3e9e               # dns.silen.org
@@ -214,7 +214,7 @@
 2606:4700:3035::ac43:8d85               # virga.pp.ua
 2606:4700:3035::ac43:b84c               # dns.kosan.moe
 2606:4700:3035::ac43:cd76               # easyhandshake.com
-2606:4700:3035::ac43:d8bd               # doh-sg.blahdns.com
+2606:4700:3035::ac43:d8bd               # doh-de.blahdns.com
 2606:4700:3036::6815:196d               # doh.syshero.org
 2606:4700:3036::6815:210e               # commons.host
 2606:4700:3036::6815:595c               # puredns.org
@@ -1187,7 +1187,7 @@
 2a01:e0a:dde:7c30:baac:6fff:feaa:6e7d   # cloud.tezoi.com
 2a02:1788:8ff::1                        # ns1.recursive.dnsbycomodo.com
 2a02:1788:8ff::2                        # ns2.recursive.dnsbycomodo.com
-2a02:1b8:10:234::2                      # doh.applied-privacy.net
+2a02:1b8:10:234::2                      # doh.appliedprivacy.net
 2a02:200:1:11::100                      # zrh1-ns01.monzoon.net
 2a02:2479:fb:6900::1                    # cloudns.bosco.ovh
 2a02:26f7:144:1:ace0:ac43::             # mask.icloud.com

@@ -120,7 +120,6 @@ dns.comss.one
 dns.connect.fail
 dns.containerpi.com
 dns.cwlys.com
-dns.d365.in
 dns.d4d.moe
 dns.d94.xyz
 dns.david888.com
