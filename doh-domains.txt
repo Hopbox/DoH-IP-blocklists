@@ -123,7 +123,6 @@ dns.cwlys.com
 dns.d4d.moe
 dns.d94.xyz
 dns.david888.com
-dns.daw.dev
 dns.decloudus.com
 dns.dgea.fr
 dns.digitale-gesellschaft.ch
