@@ -39,7 +39,7 @@
 2001:4ba0:cafe:3d2::1                   # ns2.opennameserver.org
 2001:4ca0:200:3:200:5efe:8d54:4502      # esel.stusta.mhn.de
 2001:4ca0:200:3:200:5efe:8d54:451d      # muli.stusta.mhn.de
-2001:558:fd00:ca::a                     # doh.xfinity.com
+2001:558:fd00:ca::a                     # doh2.gslb2.xfinity.com
 2001:620:0:ff::2                        # dns.switch.ch
 2001:620:0:ff::3                        # dns.switch.ch
 2001:638:602:1181:dcad:beff:feef:14     # doh.ibr.cs.tu-bs.de
@@ -70,8 +70,8 @@
 2001:bc8:710:1efa:dc00:ff:fe34:a339     # fr-dns1.bancuh.com
 2001:de4::101                           # dns.twnic.tw
 2001:de4::102                           # dns.twnic.tw
-2003:180:2:1000:0:4:0:53                # dns.telekom.de
 2003:180:2:8100:0:4:0:53                # dns.telekom.de
+2003:180:2::4:0:53                      # dns.telekom.de
 2003:4:e0b0:102:0:4:0:53                # dns.t53.de
 2003:5f:c010:1:212:185:200:25           # dns1.conne.net
 2400:3200::1                            # dns.alidns.com
@@ -115,8 +115,8 @@
 2600:1f28:60:800:ccaa:1408:fce8:8aa1    # dns.api.integration.globuscs.info
 2600:1f28:60:800:d77e:7ed1:ee6b:b8a1    # dns.api.staging.globuscs.info
 2600:1f28:60:800:ecfb:7000:18cc:392c    # dns.api.sandbox.globuscs.info
+2600:1f28:60:801:2076:9311:1ed6:d8e1    # dns.api.staging.globuscs.info
 2600:1f28:60:801:39cd:4843:7c00:1378    # dns.api.test.globuscs.info
-2600:1f28:60:801:7278:7e98:204a:c8a3    # dns.api.staging.globuscs.info
 2600:1f28:60:801:7de0:69df:2d89:b622    # dns.api.preview.globus.org
 2600:1f28:60:801:ba19:ea25:9282:b05f    # dns.api.integration.globuscs.info
 2600:1f28:60:801:e6ec:3ba3:20bf:ec17    # dns.api.sandbox.globuscs.info
@@ -132,6 +132,7 @@
 2600:6c7f:f000:202::8                   # doh-02.spectrum.com
 2602:ffbb:100:4::2                      # doh.dns.sb
 2603:c020:4000:3d34:6160:20db:353b:24d3 # o.rsaikat.com
+2603:c020:4002:be00:780d:ac99:b43f:299a # dns.stevenz.net
 2603:c020:5:3566:beef:beef:beef:beef    # dns.ofdoom.net
 2603:c020:800b:ac01:848b:d155:8652:cd03 # dns.almir1904.eu
 2603:c021:c001:31fa:780:b000:0:415      # ibuki.cgnat.net
@@ -147,10 +148,10 @@
 2604:a880:400:d0::1919:a001             # dns.vinnyp.xyz
 2604:a880:400:d1::b7a:c001              # doh-primary-pool.detoxifypornblocker.com
 2604:a880:800:10::1c1e:1001             # ns.00dani.me
-2604:abc0:50::12:b002                   # dns.stevenz.net
 2605:380:56:6::1                        # chromium.dns.nextdns.io
 2605:380:57:613::5                      # chromium.dns.nextdns.io
 2605:380:58:554::1                      # chromium.dns.nextdns.io
+2605:6f01:2000:12c::232                 # dns.stevenz.net
 2605:7980:0:6412::1                     # chromium.dns.nextdns.io
 2605:80:8:8::                           # ag.ff0x.ca
 2606:1a40::11                           # freedns.controld.com
@@ -192,7 +193,7 @@
 2606:4700:3034::6815:2bbc               # dns.kosan.moe
 2606:4700:3034::6815:2c68               # dns.unerror.network
 2606:4700:3034::6815:2e98               # doh.crypto.sx
-2606:4700:3034::6815:31ea               # bravedns.com
+2606:4700:3034::6815:31ea               # basic.bravedns.com
 2606:4700:3034::6815:3545               # dns.silentlybren.com
 2606:4700:3034::6815:357e               # dns.filipccz.eu
 2606:4700:3034::6815:39ea               # doh.ccb-net.it
@@ -201,7 +202,7 @@
 2606:4700:3034::ac43:a495               # doh.tiarap.org
 2606:4700:3034::ac43:b69a               # dns.paesa.es
 2606:4700:3034::ac43:c181               # r1bnc.com
-2606:4700:3034::ac43:c394               # bravedns.com
+2606:4700:3034::ac43:c394               # basic.bravedns.com
 2606:4700:3035::6815:4bb0               # dns.rotunneling.net
 2606:4700:3035::6815:5734               # virga.pp.ua
 2606:4700:3035::ac43:8179               # dns.haoxuan.xyz
@@ -237,8 +238,8 @@
 2606:4700::6812:7922                    # dns.surfshark.com
 2606:50c0:8000::153                     # meganerd.nl
 2606:50c0:8001::153                     # meganerd.nl
-2606:50c0:8002::153                     # shalenkov.dev
-2606:50c0:8003::153                     # shalenkov.dev
+2606:50c0:8002::153                     # meganerd.nl
+2606:50c0:8003::153                     # meganerd.nl
 2606:6680:27:1::2fa1:9182               # chromium.dns.nextdns.io
 2606:6680:6:1::852a:cba4                # chromium.dns.nextdns.io
 2607:5300:60:8449:31:ffff:ffff:ffff     # mailer.amlegion.org
@@ -1324,9 +1325,9 @@
 2a02:26f7:c6:0:ace0:70c::               # mask-h2.icloud.com
 2a02:26f7:c6:0:ace0:70d::               # mask.icloud.com
 2a02:26f7:c6:0:ace0:70e::               # mask.icloud.com
-2a02:4780:4e:dbb0:9e8b:f969:9119:60ec   # blockerads.multimediaconcept.fr
-2a02:4780:50:9223:6181:62fa:67b7:c3d4   # blockerads.multimediaconcept.fr
-2a02:6ea0:d70d:1::919:1                 # doh1.b-cdn.net
+2a02:4780:4b:c73f:9b91:a647:d9ce:e5ac   # blockerads.multimediaconcept.fr
+2a02:4780:4d:566c:16c8:b05c:2253:f5c7   # blockerads.multimediaconcept.fr
+2a02:6ea0:e237::1503:1                  # doh1.b-cdn.net
 2a03:1ac0:5857:455d::1                  # adguard.onlyfriends.info
 2a03:4000:10:2a::                       # dns.karl.one
 2a03:4000:17:7e5::b00b                  # dns.grqu.de
@@ -1390,8 +1391,8 @@
 2a10:3781:50b4:1:ea40:f2ff:fee3:451d    # doh.jeroenhd.nl
 2a10:50c0::1:ff                         # dns-unfiltered.adguard.com
 2a10:50c0::2:ff                         # dns-unfiltered.adguard.com
-2a10:50c0::ad1:ff                       # dns.adguard.com
-2a10:50c0::ad2:ff                       # dns.adguard-dns.com
+2a10:50c0::ad1:ff                       # dns.adguard-dns.com
+2a10:50c0::ad2:ff                       # dns.adguard.com
 2a10:50c0::bad1:ff                      # dns-family.adguard.com
 2a10:50c0::bad2:ff                      # dns-family.adguard.com
 2a11:3::66                              # au-syd.doh.sb
