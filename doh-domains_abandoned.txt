@@ -16,7 +16,6 @@ adguard.dessoi.cloud
 adguard.dtness.com
 adguard.ender.fr
 adguard.k0rap.com
-adguard.meddy94.de
 adguard.nielsvoorn.nl
 adguard.wirimij.nl
 adguardh.ga
