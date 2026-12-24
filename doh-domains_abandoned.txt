@@ -16,7 +16,6 @@ adguard.dessoi.cloud
 adguard.dtness.com
 adguard.ender.fr
 adguard.k0rap.com
-adguard.meddy94.de
 adguard.nielsvoorn.nl
 adguard.wirimij.nl
 adguardh.ga
@@ -65,7 +64,6 @@ dns.d365.in
 dns.d96.info
 dns.daw.dev
 dns.dns-over-https.com
-dns.dnshome.de
 dns.dnsoverhttps.net
 dns.doh.my.id
 dns.dutchwhite.nl
@@ -117,6 +115,7 @@ dns0.eu
 dns1.ipv6.dnscrypt.ca
 dns2.dnscrypt.ca
 dns2.ipv6.dnscrypt.ca
+dnsenc.com
 dnsnl-noads.alekberg.net
 dnsse-noads.alekberg.net
 dnsvps.familiamv.ml
