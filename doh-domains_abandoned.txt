@@ -19,6 +19,7 @@ adguard.ender.fr
 adguard.k0rap.com
 adguard.nielsvoorn.nl
 adguard.wirimij.nl
+adguard1.jsanagustin.net
 adguardh.ga
 aihe.app
 anydoh.sidnlabs.nl
@@ -241,4 +242,3 @@ yarp.lefolgoc.net
 ychen.cf
 ychen.ga
 zero.dns0.eu
-zougloub.eu
