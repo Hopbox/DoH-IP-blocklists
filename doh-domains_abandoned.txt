@@ -241,3 +241,4 @@ yarp.lefolgoc.net
 ychen.cf
 ychen.ga
 zero.dns0.eu
+zougloub.eu
